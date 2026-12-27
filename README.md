@@ -44,7 +44,7 @@ The UI is dependency-light: the main workspace is served as responsive HTML, CSS
 
 ## Architecture
 
-~~~mermaid
+```mermaid
 flowchart TB
     User["Engineer / reviewer"] --> UI["Browser workspace"]
     Telemetry["SDKs + OTLP + source connectors"] --> API["ResolveAI project API"]
@@ -58,11 +58,11 @@ flowchart TB
     Review --> Store
     API --> MCP["Read-only MCP tools"]
     API --> Optional["Optional FastAPI + Spring review service"]
-~~~
+```
 
 ### Investigation flow
 
-~~~mermaid
+```mermaid
 sequenceDiagram
     participant E as Engineer
     participant W as Workspace
@@ -80,11 +80,11 @@ sequenceDiagram
     E->>H: Submit remediation decision
     H-->>A: Approve, reject or request evidence
     A-->>W: Record verified resolution
-~~~
+```
 
 ### Evidence boundary
 
-~~~mermaid
+```mermaid
 flowchart LR
     Signals["Metrics / logs / deploys"] --> Model["Model signal"]
     Model --> Hypothesis["Investigation hypothesis"]
@@ -93,7 +93,7 @@ flowchart LR
     Hypothesis --> Reviewer["Human reviewer"]
     Citations --> Reviewer
     Reviewer --> Resolution["Verified resolution record"]
-~~~
+```
 
 ## Core workflow
 
