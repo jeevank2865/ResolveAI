@@ -1,0 +1,9 @@
+var/
+.env
+.venv/
+__pycache__/
+*.py[cod]
+target/
+*.class
+*.part
+.DS_Store
