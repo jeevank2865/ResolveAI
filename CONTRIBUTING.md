@@ -1,0 +1,1 @@
+Run make setup test build before changes. Keep training and test inputs separate, preserve dataset provenance, scope every new evidence query to a project and add a regression test for authorization changes. Store live-provider and simulated results separately.
